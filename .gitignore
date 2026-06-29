@@ -1,0 +1,70 @@
+# =============================================================================
+# SpendWise — .gitignore
+# =============================================================================
+
+# Environment / secrets — NEVER commit real credentials
+.env
+*.env
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Frontend dependencies
+node_modules/
+frontend/node_modules/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+.eggs/
+
+# pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+*.cover
+
+# Logs
+logs/
+*.log
+
+# Alembic
+# Keep alembic/ tracked; only ignore local override files
+alembic.ini.local
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*.DS_Store
+Thumbs.db
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Hypothesis
+.hypothesis/
+
+# Jupyter
+.ipynb_checkpoints/
